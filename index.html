@@ -1542,20 +1542,12 @@ const localDate=new Date(
 
 document.getElementById('date').min=localDate;
 
-document.getElementById('request').addEventListener('submit',event=>{
 
- event.preventDefault();
-
- const notice=document.getElementById('notice');
-
- notice.hidden=false;
-
- notice.textContent=lang==='en'
- ?'Preview mode. Contact delivery is not yet configured. Your enquiry has not been sent.'
- :'Modalità anteprima. Il servizio di invio non è ancora configurato. La richiesta non è stata inviata.';
-
-});
 </script>
-
+<script>
+const bookingForm = document.getElementById('request');
+bookingForm.action = 'https://formspree.io/f/xvkrryqw';
+bookingForm.method = 'POST';
+</script>
 </body>
 </html>
