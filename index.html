@@ -717,6 +717,291 @@ data-it="RICHIEDI INFORMAZIONI ↗">ENQUIRE ↗</a>
 
 </section>
 
+<style>
+#gallery {
+  background: #10100f;
+  border-top: 1px solid var(--line);
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 38px 24px;
+}
+
+.dish {
+  margin: 0;
+  text-align: center;
+}
+
+.dish-photo {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #171613;
+}
+
+.dish-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.dish-photo:hover img {
+  transform: scale(1.04);
+}
+
+.dish h3 {
+  color: var(--ivory);
+  font-size: 27px;
+  margin: 18px 0 8px;
+}
+
+.dish p {
+  font-size: 12px;
+  color: var(--gold);
+  margin: 0;
+}
+
+.gallery-note {
+  text-align: center;
+  font-size: 11px;
+  margin-top: 35px;
+}
+
+#dishViewer {
+  background: #10100f;
+  border: 1px solid var(--line);
+  padding: 12px;
+  width: min(94vw, 1100px);
+  max-height: 94vh;
+  color: var(--ivory);
+}
+
+#dishViewer::backdrop {
+  background: rgba(0,0,0,.92);
+}
+
+#dishViewer img {
+  display: block;
+  width: 100%;
+  max-height: 76vh;
+  object-fit: contain;
+}
+
+#dishViewer button {
+  display: block;
+  margin: 0 0 10px auto;
+  background: transparent;
+  color: var(--gold);
+  border: 0;
+  font-size: 30px;
+}
+
+@media(max-width:1000px) {
+  .dish-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width:600px) {
+  .dish-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+</style>
+
+<section id="gallery">
+
+  <div class="section-heading">
+    <div class="eyebrow"
+      data-en="A taste of my cuisine"
+      data-it="Un assaggio della mia cucina">
+      A taste of my cuisine
+    </div>
+
+    <h2 data-en="Signature dishes."
+        data-it="Piatti d'autore.">
+      Signature dishes.
+    </h2>
+
+    <div class="rule"></div>
+
+    <p data-en="Italian roots. Contemporary expression."
+       data-it="Radici italiane. Espressione contemporanea.">
+      Italian roots. Contemporary expression.
+    </p>
+  </div>
+
+  <div class="dish-grid">
+
+    <figure class="dish">
+      <button class="dish-photo" type="button">
+        <img loading="lazy"
+          src="file_0000000003a08210902d794dc01172f2.png"
+          alt="Risotto nero con tartare di gamberone">
+      </button>
+      <h3 data-en="Black Rice Risotto"
+          data-it="Risotto nero">
+        Black Rice Risotto
+      </h3>
+      <p data-en="King prawn tartare"
+         data-it="Tartare di gamberone">
+        King prawn tartare
+      </p>
+    </figure>
+
+    <figure class="dish">
+      <button class="dish-photo" type="button">
+        <img loading="lazy"
+          src="file_00000000944c8210b84c64765b424fcb.png"
+          alt="Caprese rivisitata">
+      </button>
+      <h3 data-en="Caprese Reimagined"
+          data-it="Caprese rivisitata">
+        Caprese Reimagined
+      </h3>
+      <p data-en="Mediterranean flavours"
+         data-it="Sapori mediterranei">
+        Mediterranean flavours
+      </p>
+    </figure>
+
+    <figure class="dish">
+      <button class="dish-photo" type="button">
+        <img loading="lazy"
+          src="file_000000009b508210b2d8d5f2058fa55a.png"
+          alt="Tagliatelle al nero di seppia">
+      </button>
+      <h3 data-en="Squid Ink Tagliatelle"
+          data-it="Tagliatelle al nero di seppia">
+        Squid Ink Tagliatelle
+      </h3>
+      <p data-en="Scorpionfish ragout and thyme"
+         data-it="Ragù di scorfano e timo">
+        Scorpionfish ragout and thyme
+      </p>
+    </figure>
+
+    <figure class="dish">
+      <button class="dish-photo" type="button">
+        <img loading="lazy"
+          src="file_00000000df608210943646c3eae98773.png"
+          alt="Involtino di manzo">
+      </button>
+      <h3 data-en="Beef Roulade"
+          data-it="Involtino di manzo">
+        Beef Roulade
+      </h3>
+      <p data-en="Roasted corn, broccoli and pea purée"
+         data-it="Pannocchia al forno, broccoli e crema di piselli">
+        Roasted corn, broccoli and pea purée
+      </p>
+    </figure>
+
+    <figure class="dish">
+      <button class="dish-photo" type="button">
+        <img loading="lazy"
+          src="file_00000000a20481f4a12aa67b722e8b22.png"
+          alt="Risotto alla zucca">
+      </button>
+      <h3 data-en="Pumpkin Risotto"
+          data-it="Risotto alla zucca">
+        Pumpkin Risotto
+      </h3>
+      <p data-en="Taleggio and crispy guanciale"
+         data-it="Taleggio e guanciale croccante">
+        Taleggio and crispy guanciale
+      </p>
+    </figure>
+
+    <figure class="dish">
+      <button class="dish-photo" type="button">
+        <img loading="lazy"
+          src="file_00000000c8a48243978d3ebcf90febfc.png"
+          alt="Porro confit">
+      </button>
+      <h3 data-en="Confit Leek"
+          data-it="Porro confit">
+        Confit Leek
+      </h3>
+      <p data-en="Parmesan crisp and carrot purée"
+         data-it="Cialda di parmigiano e purea di carota">
+        Parmesan crisp and carrot purée
+      </p>
+    </figure>
+
+    <figure class="dish">
+      <button class="dish-photo" type="button">
+        <img loading="lazy"
+          src="file_0000000072788210a703b5d9fbff8cce.png"
+          alt="Risotto al taleggio e pepe nero">
+      </button>
+      <h3 data-en="Taleggio Risotto"
+          data-it="Risotto al taleggio">
+        Taleggio Risotto
+      </h3>
+      <p data-en="Black pepper"
+         data-it="Pepe nero">
+        Black pepper
+      </p>
+    </figure>
+
+  </div>
+
+  <p class="gallery-note"
+     data-en="Presentation concepts based on my original dishes, with AI-assisted image editing."
+     data-it="Proposte di presentazione basate sui miei piatti originali, con immagini rielaborate tramite IA.">
+    Presentation concepts based on my original dishes, with AI-assisted image editing.
+  </p>
+
+</section>
+
+<dialog id="dishViewer">
+  <button type="button" aria-label="Close / Chiudi">
+    &times;
+  </button>
+  <img id="dishFullImage" alt="">
+</dialog>
+
+<script>
+(function(){
+  const viewer = document.getElementById('dishViewer');
+  const full = document.getElementById('dishFullImage');
+
+  document.querySelectorAll('.dish-photo').forEach(button => {
+    button.addEventListener('click', () => {
+      const photo = button.querySelector('img');
+      full.src = photo.src;
+      full.alt = photo.alt;
+      viewer.showModal();
+    });
+  });
+
+  viewer.querySelector('button').addEventListener('click', () => {
+    viewer.close();
+  });
+
+  viewer.addEventListener('click', event => {
+    if(event.target === viewer) viewer.close();
+  });
+
+  const nav = document.getElementById('navigation');
+  const link = document.createElement('a');
+  link.href = '#gallery';
+  link.dataset.en = 'Gallery';
+  link.dataset.it = 'Galleria';
+  link.textContent = 'Gallery';
+
+  nav.insertBefore(link, nav.querySelector('a[href="#territory"]'));
+})();
+</script>
+
 <section class="territory" id="territory">
 
 <div class="reveal">
