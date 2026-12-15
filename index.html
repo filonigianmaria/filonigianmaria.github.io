@@ -816,6 +816,277 @@ data-it="RICHIEDI INFORMAZIONI ↗">ENQUIRE ↗</a>
 }
 </style>
 
+<style>
+#experiences {
+  background: #10100f;
+  padding: 90px 6%;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 22px;
+  max-width: 1300px;
+  margin: 45px auto 0;
+}
+
+.experience-card {
+  grid-column: span 2;
+  padding: 36px 28px;
+  background: #151412;
+  border: 1px solid #393126;
+  transition: border-color .4s, transform .4s;
+}
+
+.experience-card:nth-child(4),
+.experience-card:nth-child(5) {
+  grid-column: span 3;
+}
+
+.experience-card:hover {
+  border-color: #bca17a;
+  transform: translateY(-4px);
+}
+
+.experience-number {
+  color: #bca17a;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.experience-card h3 {
+  color: #eee5d7;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 18px;
+}
+
+.experience-card p {
+  color: #b5afa5;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.experience-link {
+  display: inline-block;
+  color: #bca17a;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #bca17a;
+  padding-bottom: 7px;
+}
+
+.experience-footer {
+  text-align: center;
+  margin-top: 45px;
+  color: #b5afa5;
+  font-size: 13px;
+  font-style: italic;
+}
+
+@media(max-width:900px) {
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .experience-card,
+  .experience-card:nth-child(4),
+  .experience-card:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .experience-card:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media(max-width:600px) {
+  #experiences {
+    padding: 65px 6%;
+  }
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-card:last-child {
+    grid-column: span 1;
+  }
+
+  .experience-card {
+    padding: 30px 24px;
+  }
+}
+</style>
+
+<section id="experiences">
+
+  <div class="section-heading">
+
+    <div class="eyebrow"
+         data-en="Tailored to you"
+         data-it="Su misura per te">
+      Tailored to you
+    </div>
+
+    <h2 data-en="Private Experiences."
+        data-it="Esperienze esclusive.">
+      Private Experiences.
+    </h2>
+
+    <div class="rule"></div>
+
+    <p data-en="Exceptional cuisine. Intimate moments. Unforgettable memories."
+       data-it="Cucina d'eccellenza. Momenti intimi. Ricordi indimenticabili.">
+      Exceptional cuisine. Intimate moments.
+      Unforgettable memories.
+    </p>
+
+  </div>
+
+  <div class="experience-grid">
+
+    <article class="experience-card">
+
+      <div class="experience-number">01 — EXPERIENCE</div>
+
+      <h3 data-en="Private Dining"
+          data-it="Cene private">
+        Private Dining
+      </h3>
+
+      <p data-en="An intimate fine dining experience in the comfort of your home. Bespoke tasting menus, seasonal ingredients and meticulous attention to every detail."
+         data-it="Un'esperienza gastronomica esclusiva nell'intimità della tua casa. Menù degustazione su misura, ingredienti stagionali e cura meticolosa di ogni dettaglio.">
+        An intimate fine dining experience in
+        the comfort of your home. Bespoke tasting
+        menus, seasonal ingredients and meticulous
+        attention to every detail.
+      </p>
+
+      <a class="experience-link" href="#contact"
+         data-en="ENQUIRE NOW"
+         data-it="RICHIEDI INFORMAZIONI">
+        ENQUIRE NOW
+      </a>
+
+    </article>
+
+    <article class="experience-card">
+
+      <div class="experience-number">02 — EXPERIENCE</div>
+
+      <h3 data-en="Villa & Holiday Chef"
+          data-it="Chef in villa">
+        Villa & Holiday Chef
+      </h3>
+
+      <p data-en="Enjoy the luxury of a dedicated private chef throughout your stay. From leisurely breakfasts to elegant dinners, discover Tuscany through authentic and contemporary Italian cuisine."
+         data-it="Il lusso di uno chef privato durante il tuo soggiorno. Dalle colazioni rilassanti alle cene eleganti, scopri la Toscana attraverso una cucina italiana autentica e contemporanea.">
+        Enjoy the luxury of a dedicated private
+        chef throughout your stay. From leisurely
+        breakfasts to elegant dinners, discover
+        Tuscany through authentic and contemporary
+        Italian cuisine.
+      </p>
+
+      <a class="experience-link" href="#contact"
+         data-en="ENQUIRE NOW"
+         data-it="RICHIEDI INFORMAZIONI">
+        ENQUIRE NOW
+      </a>
+
+    </article>
+
+    <article class="experience-card">
+
+      <div class="experience-number">03 — EXPERIENCE</div>
+
+      <h3 data-en="Exclusive Cooking Classes"
+          data-it="Cooking class esclusive">
+        Exclusive Cooking Classes
+      </h3>
+
+      <p data-en="Explore the art of Italian cooking through a private, hands-on experience. Discover traditional techniques, fresh pasta and contemporary culinary creations."
+         data-it="Esplora l'arte della cucina italiana attraverso un'esperienza privata e interattiva. Scopri tecniche tradizionali, pasta fresca e creazioni gastronomiche contemporanee.">
+        Explore the art of Italian cooking through
+        a private, hands-on experience. Discover
+        traditional techniques, fresh pasta and
+        contemporary culinary creations.
+      </p>
+
+      <a class="experience-link" href="#contact"
+         data-en="ENQUIRE NOW"
+         data-it="RICHIEDI INFORMAZIONI">
+        ENQUIRE NOW
+      </a>
+
+    </article>
+
+    <article class="experience-card">
+
+      <div class="experience-number">04 — EXPERIENCE</div>
+
+      <h3 data-en="Bespoke Events"
+          data-it="Eventi su misura">
+        Bespoke Events
+      </h3>
+
+      <p data-en="Celebrate life's most meaningful occasions with a distinctive culinary experience. Private celebrations, anniversaries and exclusive gastronomic events, designed around your vision."
+         data-it="Celebra le occasioni più importanti con un'esperienza gastronomica distintiva. Feste private, anniversari ed eventi culinari esclusivi, progettati intorno ai tuoi desideri.">
+        Celebrate life's most meaningful occasions
+        with a distinctive culinary experience.
+        Private celebrations, anniversaries and
+        exclusive gastronomic events, designed
+        around your vision.
+      </p>
+
+      <a class="experience-link" href="#contact"
+         data-en="ENQUIRE NOW"
+         data-it="RICHIEDI INFORMAZIONI">
+        ENQUIRE NOW
+      </a>
+
+    </article>
+
+    <article class="experience-card">
+
+      <div class="experience-number">05 — EXPERIENCE</div>
+
+      <h3 data-en="Personal Chef & Wellness"
+          data-it="Personal chef e benessere">
+        Personal Chef & Wellness
+      </h3>
+
+      <p data-en="A personalised culinary service designed around your lifestyle. Balanced menus, premium ingredients and carefully prepared meals that combine pleasure, quality and wellbeing."
+         data-it="Un servizio gastronomico personalizzato intorno al tuo stile di vita. Menù equilibrati, ingredienti selezionati e preparazioni curate che uniscono piacere, qualità e benessere.">
+        A personalised culinary service designed
+        around your lifestyle. Balanced menus,
+        premium ingredients and carefully prepared
+        meals that combine pleasure, quality and
+        wellbeing.
+      </p>
+
+      <a class="experience-link" href="#contact"
+         data-en="ENQUIRE NOW"
+         data-it="RICHIEDI INFORMAZIONI">
+        ENQUIRE NOW
+      </a>
+
+    </article>
+
+  </div>
+
+  <p class="experience-footer"
+     data-en="Every experience is unique. Every detail is personal."
+     data-it="Ogni esperienza è unica. Ogni dettaglio è personale.">
+    Every experience is unique. Every detail is personal.
+  </p>
+
+</section>
+
 <section id="gallery">
 
   <div class="section-heading">
