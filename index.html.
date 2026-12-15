@@ -1,0 +1,674 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="description" content="Gian Maria Filoni. Exclusive private chef and bespoke culinary experiences in Tuscany, Italy.">
+<title>Gian Maria Filoni — Private Chef</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --black:#0c0c0c;
+ --ivory:#f0ebe2;
+ --gold:#bba47c;
+ --muted:#a19e97;
+ --line:rgba(187,164,124,.23);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{
+ margin:0;
+ background:var(--black);
+ color:var(--ivory);
+ font-family:'Montserrat',sans-serif;
+ font-weight:300;
+ -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--gold);color:var(--black)}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+
+header{
+ position:fixed;
+ top:0;
+ left:0;
+ width:100%;
+ z-index:100;
+ padding:22px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:rgba(12,12,12,.94);
+ backdrop-filter:blur(16px);
+ border-bottom:1px solid var(--line);
+}
+
+.brand{
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-size:23px;
+ letter-spacing:2px;
+ line-height:1;
+}
+
+.brand small{
+ display:block;
+ font-family:'Montserrat',sans-serif;
+ font-size:8px;
+ letter-spacing:5px;
+ color:var(--gold);
+ margin-top:10px;
+}
+
+nav{display:flex;align-items:center;gap:30px}
+nav a,.language{
+ font-size:10px;
+ letter-spacing:2px;
+ text-transform:uppercase;
+ transition:color .3s;
+}
+nav a:hover{color:var(--gold)}
+.language,.menu-toggle{
+ border:0;
+ background:transparent;
+ color:var(--gold);
+ padding:10px;
+}
+.menu-toggle{display:none;font-size:23px}
+
+.hero{
+ min-height:100svh;
+ position:relative;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:150px 7% 100px;
+ overflow:hidden;
+ background:radial-gradient(ellipse at 50% 40%,#252119 0%,#11110f 48%,#0c0c0c 78%);
+}
+.hero:before{
+ content:"";
+ position:absolute;
+ inset:115px 25px 25px;
+ border:1px solid var(--line);
+ pointer-events:none;
+}
+.hero-content{position:relative;max-width:1000px}
+.monogram{
+ width:100px;
+ height:100px;
+ margin:0 auto 38px;
+ border:1px solid var(--gold);
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-size:32px;
+ letter-spacing:-3px;
+ color:var(--gold);
+}
+.eyebrow{
+ font-size:10px;
+ font-weight:400;
+ letter-spacing:4px;
+ color:var(--gold);
+ text-transform:uppercase;
+ line-height:2;
+}
+h1,h2,h3{
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-weight:300;
+}
+h1{
+ font-size:clamp(58px,9vw,125px);
+ line-height:.98;
+ letter-spacing:-2px;
+ margin:25px 0;
+}
+h1 em{font-weight:300;color:var(--gold)}
+.hero p{
+ max-width:540px;
+ margin:30px auto;
+ font-size:13px;
+ line-height:2.1;
+ color:var(--muted);
+}
+.button{
+ display:inline-flex;
+ justify-content:center;
+ align-items:center;
+ gap:25px;
+ padding:19px 30px;
+ border:1px solid var(--gold);
+ background:transparent;
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:2px;
+ text-transform:uppercase;
+ transition:background .4s,color .4s;
+}
+.button:hover{background:var(--gold);color:var(--black)}
+.scroll-note{
+ position:absolute;
+ bottom:42px;
+ left:50%;
+ transform:translateX(-50%);
+ color:var(--muted);
+ font-size:8px;
+ letter-spacing:4px;
+}
+section{padding:110px 9%}
+h2{
+ font-size:clamp(44px,6vw,80px);
+ line-height:1.04;
+ margin:20px 0 30px;
+}
+p{font-size:14px;line-height:2.1;color:var(--muted)}
+.rule{height:1px;width:65px;background:var(--gold);margin:30px 0}
+
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:10%;
+ align-items:center;
+}
+.portrait{
+ min-height:490px;
+ position:relative;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:linear-gradient(145deg,#27231d,#111);
+ border:1px solid var(--line);
+}
+.portrait:after{
+ content:"";
+ position:absolute;
+ inset:18px;
+ border:1px solid var(--line);
+}
+.portrait-mark{
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-size:100px;
+ font-style:italic;
+ color:var(--gold);
+ opacity:.7;
+}
+.signature{
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-style:italic;
+ font-size:37px;
+ color:var(--gold);
+ margin-top:30px;
+}
+
+.philosophy{
+ background:#e9e3d8;
+ color:#22211e;
+ text-align:center;
+ padding:100px 12%;
+}
+.philosophy .eyebrow{color:#786344}
+.philosophy blockquote{
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-size:clamp(36px,5vw,65px);
+ font-weight:400;
+ line-height:1.2;
+ max-width:900px;
+ margin:30px auto;
+}
+.philosophy p{color:#6b655c;font-size:12px}
+
+.section-heading{text-align:center;margin-bottom:65px}
+.experience{
+ display:grid;
+ grid-template-columns:80px 1fr 1fr;
+ align-items:center;
+ gap:35px;
+ padding:45px 0;
+ border-top:1px solid var(--line);
+}
+.experience:last-child{border-bottom:1px solid var(--line)}
+.number{
+ color:var(--gold);
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-size:36px;
+}
+.experience h3{font-size:42px;line-height:1.1;margin:0}
+.experience p{margin:0}
+.experience a{
+ display:inline-block;
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:2px;
+ margin-top:20px;
+}
+.territory{
+ text-align:center;
+ background:radial-gradient(ellipse at center,#28231c,#10100f 75%);
+ border-top:1px solid var(--line);
+ border-bottom:1px solid var(--line);
+}
+.territory p{max-width:650px;margin:20px auto}
+.locations{
+ color:var(--gold);
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-size:26px;
+ line-height:1.8;
+ margin:35px auto;
+}
+
+.contact{
+ display:grid;
+ grid-template-columns:1fr 1.2fr;
+ gap:10%;
+}
+form{display:grid;gap:22px}
+.field{display:flex;flex-direction:column;gap:10px}
+label{
+ font-size:9px;
+ letter-spacing:2px;
+ text-transform:uppercase;
+ color:var(--gold);
+}
+input,select,textarea{
+ width:100%;
+ border:0;
+ border-bottom:1px solid var(--line);
+ border-radius:0;
+ background:transparent;
+ color:var(--ivory);
+ padding:12px 0;
+ font-size:14px;
+ outline:none;
+ color-scheme:dark;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+select option{background:#171717;color:var(--ivory)}
+textarea{min-height:110px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#notice{font-size:12px;line-height:1.8;color:var(--gold)}
+
+footer{
+ border-top:1px solid var(--line);
+ text-align:center;
+ padding:60px 6% 35px;
+}
+.footer-name{
+ font-family:'Cormorant Garamond',Georgia,serif;
+ font-size:36px;
+ letter-spacing:2px;
+}
+footer p{font-size:10px;letter-spacing:2px}
+.copyright{margin-top:40px;font-size:9px;color:#777}
+
+.reveal{opacity:1;transform:none}
+.js .reveal{
+ opacity:0;
+ transform:translateY(25px);
+ transition:opacity .9s ease,transform .9s ease;
+}
+.js .reveal.visible{opacity:1;transform:none}
+
+@media(max-width:800px){
+ header{padding:20px 6%}
+ .brand{font-size:20px}
+ .menu-toggle{display:block}
+ nav{
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  width:100%;
+  background:#101010;
+  padding:35px;
+  flex-direction:column;
+  border-bottom:1px solid var(--line);
+ }
+ nav.open{display:flex}
+ .hero:before{inset:100px 12px 15px}
+ .hero{padding:135px 8% 90px}
+ h1{letter-spacing:-1px}
+ .monogram{width:80px;height:80px;font-size:27px}
+ section{padding:75px 7%}
+ .about,.contact{grid-template-columns:1fr;gap:45px}
+ .portrait{min-height:340px}
+ .experience{grid-template-columns:40px 1fr;gap:15px}
+ .experience>div:last-child{grid-column:2}
+ .experience h3{font-size:35px}
+ .philosophy{padding:75px 8%}
+ .section-heading{margin-bottom:40px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .js .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <a href="#" class="brand">
+  GIAN MARIA FILONI
+  <small>PRIVATE CHEF</small>
+ </a>
+
+ <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+
+ <nav id="navigation">
+  <a href="#about" data-en="The Chef" data-it="Lo Chef">The Chef</a>
+  <a href="#experiences" data-en="Experiences" data-it="Esperienze">Experiences</a>
+  <a href="#territory" data-en="Tuscany" data-it="Toscana">Tuscany</a>
+  <a href="#contact" data-en="Enquiries" data-it="Contatti">Enquiries</a>
+  <button class="language" id="language">IT / EN</button>
+ </nav>
+</header>
+
+<main>
+
+<section class="hero">
+ <div class="hero-content">
+  <div class="monogram">GMF</div>
+  <div class="eyebrow">Private Chef — Tuscany, Italy</div>
+
+  <h1>
+   <span data-en="Beyond dining." data-it="Oltre la cucina.">Beyond dining.</span>
+   <br>
+   <em data-en="An experience." data-it="Un'esperienza.">An experience.</em>
+  </h1>
+
+  <p data-en="The intimacy of a private table. The elegance of contemporary Italian cuisine. An experience created entirely around you."
+     data-it="L'intimità di una tavola privata. L'eleganza della cucina italiana contemporanea. Un'esperienza creata interamente intorno a te.">
+   The intimacy of a private table. The elegance of contemporary Italian cuisine. An experience created entirely around you.
+  </p>
+
+  <a class="button" href="#contact">
+   <span data-en="Discover your experience" data-it="Scopri la tua esperienza">Discover your experience</span>
+   <span>↗</span>
+  </a>
+ </div>
+ <div class="scroll-note">SCROLL TO EXPLORE</div>
+</section>
+
+<section id="about" class="about">
+ <div class="portrait reveal">
+  <div class="portrait-mark">GMF</div>
+ </div>
+
+ <div class="reveal">
+  <div class="eyebrow" data-en="The chef behind the experience" data-it="Lo chef dietro l'esperienza">The chef behind the experience</div>
+  <h2>Gian Maria<br>Filoni.</h2>
+  <div class="rule"></div>
+
+  <p data-en="Rooted in Italian culinary tradition and inspired by contemporary gastronomy, my cuisine celebrates the purity of ingredients, the rhythm of the seasons and the beauty of simplicity."
+     data-it="Radicata nella tradizione culinaria italiana e ispirata alla gastronomia contemporanea, la mia cucina celebra la purezza degli ingredienti, il ritmo delle stagioni e la bellezza della semplicità.">
+   Rooted in Italian culinary tradition and inspired by contemporary gastronomy, my cuisine celebrates the purity of ingredients, the rhythm of the seasons and the beauty of simplicity.
+  </p>
+
+  <p data-en="With years of professional kitchen experience and a particular passion for Mediterranean cuisine and seafood, I create intimate, bespoke dining experiences with care, precision and discretion."
+     data-it="Con anni di esperienza professionale e una particolare passione per la cucina mediterranea e il pesce, creo esperienze gastronomiche intime e personalizzate, con cura, precisione e discrezione.">
+   With years of professional kitchen experience and a particular passion for Mediterranean cuisine and seafood, I create intimate, bespoke dining experiences with care, precision and discretion.
+  </p>
+
+  <div class="signature">Gian Maria Filoni</div>
+ </div>
+</section>
+
+<section class="philosophy">
+ <div class="reveal">
+  <div class="eyebrow" data-en="A culinary philosophy" data-it="Una filosofia gastronomica">A culinary philosophy</div>
+
+  <blockquote data-en="True luxury lies in the details, in the quality of an ingredient and in the emotions that remain long after the last course."
+  data-it="Il vero lusso risiede nei dettagli, nella qualità di un ingrediente e nelle emozioni che rimangono dopo l'ultima portata.">
+   True luxury lies in the details, in the quality of an ingredient and in the emotions that remain long after the last course.
+  </blockquote>
+
+  <p>— GIAN MARIA FILONI</p>
+ </div>
+</section>
+
+<section id="experiences">
+ <div class="section-heading reveal">
+  <div class="eyebrow" data-en="Tailored exclusively to you" data-it="Create esclusivamente per te">Tailored exclusively to you</div>
+  <h2 data-en="Signature experiences." data-it="Esperienze esclusive.">Signature experiences.</h2>
+ </div>
+
+ <article class="experience reveal">
+  <div class="number">01</div>
+  <h3>Private<br>Fine Dining</h3>
+  <div>
+   <p data-en="An intimate restaurant experience in the privacy of your own residence. Personalised tasting menus, seasonal ingredients and refined presentation."
+      data-it="Un'esperienza da ristorante nell'intimità della tua residenza. Menu degustazione personalizzati, ingredienti stagionali e presentazioni raffinate.">
+    An intimate restaurant experience in the privacy of your own residence. Personalised tasting menus, seasonal ingredients and refined presentation.
+   </p>
+   <a href="#contact" data-en="ENQUIRE ↗" data-it="RICHIEDI INFORMAZIONI ↗">ENQUIRE ↗</a>
+  </div>
+ </article>
+
+ <article class="experience reveal">
+  <div class="number">02</div>
+  <h3>Luxury Villa<br>Experiences</h3>
+  <div>
+   <p data-en="A dedicated private chef for your Tuscan escape. From leisurely breakfasts to elegant dinners, every detail is tailored to your stay."
+      data-it="Uno chef privato dedicato al tuo soggiorno in Toscana. Dalle colazioni rilassate alle cene eleganti, ogni dettaglio è pensato per te.">
+    A dedicated private chef for your Tuscan escape. From leisurely breakfasts to elegant dinners, every detail is tailored to your stay.
+   </p>
+   <a href="#contact" data-en="ENQUIRE ↗" data-it="RICHIEDI INFORMAZIONI ↗">ENQUIRE ↗</a>
+  </div>
+ </article>
+
+ <article class="experience reveal">
+  <div class="number">03</div>
+  <h3>Bespoke<br>Cooking Classes</h3>
+  <div>
+   <p data-en="Discover the techniques, traditions and secrets of Italian cuisine through an exclusive hands-on culinary experience."
+      data-it="Scopri le tecniche, le tradizioni e i segreti della cucina italiana attraverso un'esclusiva esperienza gastronomica pratica.">
+    Discover the techniques, traditions and secrets of Italian cuisine through an exclusive hands-on culinary experience.
+   </p>
+   <a href="#contact" data-en="ENQUIRE ↗" data-it="RICHIEDI INFORMAZIONI ↗">ENQUIRE ↗</a>
+  </div>
+ </article>
+
+ <article class="experience reveal">
+  <div class="number">04</div>
+  <h3>Exclusive<br>Celebrations</h3>
+  <div>
+   <p data-en="Meaningful occasions deserve extraordinary attention. Bespoke menus for intimate celebrations and unforgettable private gatherings."
+      data-it="Le occasioni importanti meritano attenzioni straordinarie. Menu su misura per celebrazioni intime e indimenticabili eventi privati.">
+    Meaningful occasions deserve extraordinary attention. Bespoke menus for intimate celebrations and unforgettable private gatherings.
+   </p>
+   <a href="#contact" data-en="ENQUIRE ↗" data-it="RICHIEDI INFORMAZIONI ↗">ENQUIRE ↗</a>
+  </div>
+ </article>
+</section>
+
+<section id="territory" class="territory">
+ <div class="reveal">
+  <div class="eyebrow" data-en="Inspired by a place" data-it="Ispirato da un territorio">Inspired by a place</div>
+  <h2 data-en="The soul of Tuscany." data-it="L'anima della Toscana.">The soul of Tuscany.</h2>
+
+  <p data-en="From historic villas among the vineyards to elegant coastal residences, discover the pleasure of a truly personal culinary experience."
+     data-it="Dalle ville storiche immerse nei vigneti alle eleganti residenze sulla costa, scopri il piacere di un'esperienza gastronomica autenticamente personale.">
+   From historic villas among the vineyards to elegant coastal residences, discover the pleasure of a truly personal culinary experience.
+  </p>
+
+  <div class="locations">
+   Florence · Chianti · Lucca<br>
+   Forte dei Marmi · Val d'Orcia
+  </div>
+
+  <a href="#contact" class="button" data-en="Plan your stay" data-it="Organizza il tuo soggiorno">Plan your stay</a>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="reveal">
+  <div class="eyebrow" data-en="Private enquiries" data-it="Richieste private">Private enquiries</div>
+
+  <h2 data-en="Something extraordinary begins here." data-it="Qualcosa di straordinario inizia qui.">
+   Something extraordinary begins here.
+  </h2>
+
+  <div class="rule"></div>
+
+  <p data-en="Every experience begins with a conversation. Share your wishes, your occasion and your preferences."
+     data-it="Ogni esperienza inizia con una conversazione. Raccontami i tuoi desideri, la tua occasione e le tue preferenze.">
+   Every experience begins with a conversation. Share your wishes, your occasion and your preferences.
+  </p>
+ </div>
+
+ <form id="request" class="reveal">
+
+  <div class="field">
+   <label for="name" data-en="Your name" data-it="Nome e cognome">Your name</label>
+   <input id="name" name="name" autocomplete="name" required>
+  </div>
+
+  <div class="field">
+   <label for="email">Email</label>
+   <input id="email" name="email" type="email" autocomplete="email" required>
+  </div>
+
+  <div class="form-row">
+   <div class="field">
+    <label for="date" data-en="Preferred date" data-it="Data desiderata">Preferred date</label>
+    <input id="date" name="date" type="date" required>
+   </div>
+   <div class="field">
+    <label for="guests" data-en="Guests" data-it="Ospiti">Guests</label>
+    <input id="guests" name="guests" type="number" min="1" required>
+   </div>
+  </div>
+
+  <div class="field">
+   <label for="service" data-en="Your experience" data-it="La tua esperienza">Your experience</label>
+   <select id="service" name="service">
+    <option>Private Fine Dining</option>
+    <option>Luxury Villa Experience</option>
+    <option>Cooking Class</option>
+    <option>Exclusive Celebration</option>
+   </select>
+  </div>
+
+  <div class="field">
+   <label for="location" data-en="Location" data-it="Località">Location</label>
+   <input id="location" name="location" required>
+  </div>
+
+  <div class="field">
+   <label for="details" data-en="Tell me about your occasion" data-it="Raccontami la tua occasione">Tell me about your occasion</label>
+   <textarea id="details" name="details"></textarea>
+  </div>
+
+  <button type="submit" class="button" data-en="Prepare your enquiry ↗" data-it="Prepara la richiesta ↗">
+   Prepare your enquiry ↗
+  </button>
+
+  <div id="notice" role="status" hidden></div>
+
+ </form>
+</section>
+
+</main>
+
+<footer>
+ <div class="footer-name">Gian Maria Filoni</div>
+ <p>PRIVATE CHEF — TUSCANY, ITALY</p>
+ <div class="copyright">© 2026 Gian Maria Filoni. All rights reserved.</div>
+</footer>
+
+<script>
+let lang='en';
+
+const languageButton=document.getElementById('language');
+const menuButton=document.getElementById('menuToggle');
+const navigation=document.getElementById('navigation');
+
+function setLanguage(next){
+ lang=next;
+ document.documentElement.lang=lang;
+
+ document.querySelectorAll('[data-en]').forEach(element=>{
+  element.textContent=element.dataset[lang];
+ });
+
+ languageButton.textContent=lang==='en'?'IT':'EN';
+
+ try{
+  localStorage.setItem('gmf-language',lang);
+ }catch(e){}
+}
+
+languageButton.addEventListener('click',()=>{
+ setLanguage(lang==='en'?'it':'en');
+});
+
+try{
+ const saved=localStorage.getItem('gmf-language');
+ if(saved==='it'||saved==='en'){
+  setLanguage(saved);
+ }else{
+  setLanguage(navigator.language.startsWith('it')?'it':'en');
+ }
+}catch(e){
+ setLanguage('en');
+}
+
+menuButton.addEventListener('click',()=>{
+ const open=navigation.classList.toggle('open');
+ menuButton.textContent=open?'×':'☰';
+ menuButton.setAttribute('aria-expanded',String(open));
+});
+
+navigation.querySelectorAll('a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  navigation.classList.remove('open');
+  menuButton.textContent='☰';
+  menuButton.setAttribute('aria-expanded','false');
+ });
+});
+
+if('IntersectionObserver' in window){
+ document.documentElement.classList.add('js');
+
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){
+    entry.target.classList.add('visible');
+    observer.unobserve(entry.target);
+   }
+  });
+ },{threshold:0.08});
+
+ document.querySelectorAll('.reveal').forEach(element=>{
+  observer.observe(element);
+ });
+}
+
+const today=new Date();
+const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById('date').min=localDate;
+
+document.getElementById('request').addEventListener('submit',event=>{
+ event.preventDefault();
+
+ const notice=document.getElementById('notice');
+ notice.hidden=false;
+ notice.textContent=lang==='en'
+ ?'Preview mode. Contact delivery is not yet configured. Your enquiry has not been sent.'
+ :'Modalità anteprima. Il servizio di invio non è ancora configurato. La richiesta non è stata inviata.';
+});
+</script>
+
+</body>
+</html>
