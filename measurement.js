@@ -23,9 +23,10 @@
   if(choice)alarm=setTimeout(sync,Math.min(86400000,Math.max(1,expires(choice.time)-Date.now())));
  }
  // Only recognise the public codes on our campaign links. Never forward arbitrary query values.
- const codes=new Map([['instagram','social'],['facebook','social'],['villa','referral'],['concierge','referral'],['meta','paid_social']]);
+ const codes=new Map([['google','cpc'],['instagram','social'],['facebook','social'],['villa','referral'],['concierge','referral'],['meta','paid_social']]);
  function campaign(){
   const q=new URLSearchParams(location.search), source=q.get('utm_source');
+  if(source==='google'&&!choice?.analytics)return {};
   if(codes.has(source)&&codes.get(source)===q.get('utm_medium')&&q.get('utm_campaign')==='tuscany_2027')
    return {utm_source:source,utm_medium:codes.get(source),utm_campaign:'tuscany_2027'};
   return {};
